@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wotsycom/wotsy-mcp",
+  "description": "Official remote MCP server for Wotsy (wotsy.com) — verified school textbook chapter lists, chapter articles, and interactive 3D science models.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wotsy.com/mcp"
+    }
+  ]
+}
